@@ -1,0 +1,116 @@
+body
+{
+    background-color: #1eb4fa;
+    text-align:center;
+    font-family: "Sofia", cursive;
+    font-weight: bolder;
+    margin:0;
+ background-image: url('https://i.pinimg.com/736x/f4/d0/31/f4d031b76bd766deee30e663942fcf26.jpg'); /* استبدلها بمسار الصورة */
+  background-repeat: no-repeat;            /* عدم تكرار الصورة */
+  background-position: center center;      /* وضع الصورة في منتصف الصفحة */
+  background-attachment: fixed;            /* جعل الخلفية ثابتة */
+  background-size: cover;   
+  
+}
+p{
+    font-size: 30px;
+    color:rgb(16, 11, 4);
+    border:2px dotted red;
+    border-radius: 20px;
+    padding:20px;
+    margin:20px;
+    background-color: aliceblue;
+    text-align: justify;
+}
+h1
+{
+    color:red;
+    font-style:italic;
+}
+td img
+{
+    border-radius: 20px;
+    width:300px;
+    height:300px;
+}
+table{
+    margin-left: auto;
+    margin-right: auto;
+}
+.p1
+{
+    text-align: justify;
+    color:blue;
+}
+.img1
+{
+  
+    height:500px;
+    border-radius: 20px;
+}
+td img:hover{
+    width:400px;
+    height:400px;
+}
+header,footer{
+    background-color: aliceblue;
+    padding:20px;
+}
+nav a{
+    margin:0 15px;
+    font-size: 25px;
+    color:brown;
+    text-decoration: none;
+}
+nav a:hover{
+    text-decoration: underline;
+}
+ol,ul{
+    text-align: right;
+}
+#slide
+
+{
+    width:100%;
+    height:300px;
+
+}
+#welcome
+{
+    position:fixed;
+    width:300px;
+    background-color: aquamarine;
+}
+#bn1
+{
+    font-size: 30px;
+    width:100px;
+    background-color: blue;
+}
+label{
+
+    display:block;
+    margin-top:10px;
+    font-size: 20px;
+}
+input,textarea,button{
+    width:50%;
+    padding:6px;
+    margin-top: 10px;
+    font-size: 20px;
+    text-align: right;
+}
+fieldset{
+    margin: 100px;
+    background-color: blue;
+}
+#img2
+{
+width:100px;
+height:100px;
+border-radius: 50%;
+
+}
+span{
+    font-size: 30px;
+}
